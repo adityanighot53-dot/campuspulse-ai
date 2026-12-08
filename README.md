@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusPulse AI
 
 **Intelligent Campus Issue-Management & Predictive Operations Platform**
@@ -206,3 +207,6 @@ CampusPulse AI builds to a static Single Page Application (`dist/`) and pairs wi
 - **Live Supabase Dependency**: No mock database or static dashboard dataset is shipped. Without `.env.local` configured and `supabase/schema.sql` applied, authenticated routes redirect to `/login` and dashboards display empty/setup states.
 - **Attachment Upload Bucket**: `storageService.ts` targets an `issue-attachments` Supabase Storage bucket, while attachment file inputs are not yet exposed in `ReportIssuePage.tsx`.
 - **Single-Department Assignment per Staff User**: Staff accounts are scoped to one `department_id` in `public.profiles` as enforced by PostgreSQL RLS.
+=======
+# campuspulse-ai
+>>>>>>> 202e0ed31c7c6fc0d43472ebba9c9efd936a9e84
